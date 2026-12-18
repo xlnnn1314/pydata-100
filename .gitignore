@@ -1,0 +1,18 @@
+# Local test artifacts
+.deps/
+.tmp/
+.pip-cache/
+venv/
+.venv/
+.venv2/
+__pycache__/
+*.pyc
+
+# Secrets (never commit Streamlit secrets)
+.streamlit/secrets.toml
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
