@@ -2,7 +2,7 @@
 
 把一份《Python 数据分析》试卷做成一个可练习、可复盘、可自测的 Streamlit Web 应用。
 
-> **在线体验**：部署完成后补充地址。
+> **在线体验**：<https://pydata-100.streamlit.app>
 
 ![应用预览](assets/preview.png)
 
