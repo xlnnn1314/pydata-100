@@ -40,6 +40,8 @@ streamlit run app.py
 
 浏览器打开终端中提示的本地地址，默认是 <http://localhost:8501>。
 
+> 兼容性提示：当前依赖组合请在 **Python 3.12** 运行（Streamlit Cloud 实例也已固定为 3.12）；`altair<6` 在 Python 3.14 下会出现导入错误。
+
 ## 项目结构
 
 ```text
